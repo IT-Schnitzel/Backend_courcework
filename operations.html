@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Журнал операций — ООО «Стройбаза»</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f6f9; color: #333; }
+        .header { background: #2c3e50; color: white; padding: 16px 32px; display: flex; justify-content: space-between; align-items: center; }
+        .header h1 { font-size: 20px; }
+        .header nav a { color: #b0c4de; text-decoration: none; margin-left: 18px; font-size: 13px; }
+        .header nav a:hover { color: white; }
+        .container { max-width: 1100px; margin: 20px auto; padding: 0 20px; }
+        .toolbar { display: flex; gap: 10px; margin-bottom: 16px; }
+        .toolbar select { padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 13px; }
+        table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+        th, td { padding: 10px 14px; text-align: left; font-size: 13px; border-bottom: 1px solid #e5e7eb; }
+        th { background: #f9fafb; font-weight: 600; color: #6b7280; text-transform: uppercase; font-size: 11px; letter-spacing: 0.4px; }
+        tr:hover { background: #f9fafb; }
+        .type-in { color: #27ae60; font-weight: 600; }
+        .type-out { color: #e74c3c; font-weight: 600; }
+        .empty { text-align: center; padding: 24px; color: #9ca3af; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Журнал складских операций — ООО «Стройбаза»</h1>
+        <nav>
+            <a href="products.html">Запасы</a>
+            <a href="operations.html">Операции</a>
+            <a href="categories.html">Справочники</a>
+        </nav>
+    </div>
+
+    <div class="container">
+        <div class="toolbar">
+            <select>
+                <option value="">Все операции</option>
+                <option value="in">Приход</option>
+                <option value="out">Расход</option>
+            </select>
+            <select>
+                <option value="">Все товары</option>
+                <option>Цемент М400</option>
+                <option>Кирпич красный</option>
+                <option>Дрель Makita</option>
+            </select>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Дата и время</th>
+                    <th>Тип</th>
+                    <th>Товар</th>
+                    <th>Артикул</th>
+                    <th>Количество</th>
+                    <th>Сотрудник</th>
+                    <th>Примечание</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>12.05.2026, 09:15</td>
+                    <td><span class="type-in">Приход</span></td>
+                    <td>Цемент М400</td>
+                    <td>CEM-001</td>
+                    <td>200 кг</td>
+                    <td>Иванов А.П.</td>
+                    <td>Поставка от ООО «ЦементСнаб», накладная №452</td>
+                </tr>
+                <tr>
+                    <td>12.05.2026, 10:30</td>
+                    <td><span class="type-out">Расход</span></td>
+                    <td>Цемент М400</td>
+                    <td>CEM-001</td>
+                    <td>80 кг</td>
+                    <td>Петров В.С.</td>
+                    <td>Отгрузка на объект «Северный», заявка №112</td>
+                </tr>
+                <tr>
+                    <td>11.05.2026, 14:00</td>
+                    <td><span class="type-in">Приход</span></td>
+                    <td>Дрель Makita HP1630</td>
+                    <td>DRL-100</td>
+                    <td>10 шт</td>
+                    <td>Иванов А.П.</td>
+                    <td>Новая партия от поставщика</td>
+                </tr>
+                <tr>
+                    <td>11.05.2026, 15:45</td>
+                    <td><span class="type-out">Расход</span></td>
+                    <td>Дрель Makita HP1630</td>
+                    <td>DRL-100</td>
+                    <td>3 шт</td>
+                    <td>Сидоров М.Е.</td>
+                    <td>Выдача в цех №2</td>
+                </tr>
+                <tr>
+                    <td>10.05.2026, 11:20</td>
+                    <td><span class="type-in">Приход</span></td>
+                    <td>Саморезы по дереву 3.5x41</td>
+                    <td>SAM-020</td>
+                    <td>10 000 шт</td>
+                    <td>Иванов А.П.</td>
+                    <td>—</td>
+                </tr>
+                <tr>
+                    <td>10.05.2026, 08:00</td>
+                    <td><span class="type-out">Расход</span></td>
+                    <td>Кирпич красный полнотелый</td>
+                    <td>KRP-010</td>
+                    <td>500 шт</td>
+                    <td>Петров В.С.</td>
+                    <td>Строительство перегородки</td>
+                </tr>
+                <tr>
+                    <td>09.05.2026, 16:30</td>
+                    <td><span class="type-in">Приход</span></td>
+                    <td>Песок строительный</td>
+                    <td>SND-001</td>
+                    <td>5 000 кг</td>
+                    <td>Иванов А.П.</td>
+                    <td>Самовывоз с карьера</td>
+                </tr>
+                <tr>
+                    <td>09.05.2026, 13:00</td>
+                    <td><span class="type-out">Расход</span></td>
+                    <td>Шуруповёрт Bosch</td>
+                    <td>SHU-050</td>
+                    <td>2 шт</td>
+                    <td>Сидоров М.Е.</td>
+                    <td>Последние — остаток обнулился</td>
+                </tr>
+            </tbody>
+        </table>
+        <p style="text-align:center;margin-top:12px;font-size:13px;color:#6b7280;">Всего записей: 8 | Страница 1 из 1</p>
+    </div>
+</body>
+</html>

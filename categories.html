@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Справочники — ООО «Стройбаза»</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f6f9; color: #333; }
+        .header { background: #2c3e50; color: white; padding: 16px 32px; display: flex; justify-content: space-between; align-items: center; }
+        .header h1 { font-size: 20px; }
+        .header nav a { color: #b0c4de; text-decoration: none; margin-left: 18px; font-size: 13px; }
+        .header nav a:hover { color: white; }
+        .container { max-width: 1100px; margin: 20px auto; padding: 0 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .card { background: white; border-radius: 8px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+        .card h2 { font-size: 17px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid #e5e7eb; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { padding: 8px 12px; text-align: left; font-size: 13px; border-bottom: 1px solid #f3f4f6; }
+        th { color: #6b7280; font-weight: 600; font-size: 11px; text-transform: uppercase; }
+        .btn-sm { padding: 3px 8px; border: none; border-radius: 4px; cursor: pointer; font-size: 11px; }
+        .btn-danger { background: #fee2e2; color: #b91c1c; }
+        .empty { text-align: center; padding: 16px; color: #9ca3af; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Справочники — ООО «Стройбаза»</h1>
+        <nav>
+            <a href="products.html">Запасы</a>
+            <a href="operations.html">Операции</a>
+            <a href="categories.html">Справочники</a>
+        </nav>
+    </div>
+
+    <div class="container">
+        <!-- Категории -->
+        <div class="card">
+            <h2>Категории товаров</h2>
+            <table>
+                <thead>
+                    <tr><th>Название</th><th>Описание</th><th></th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Стройматериалы</td>
+                        <td>Цемент, песок, кирпич, сухие смеси</td>
+                        <td style="text-align:right;"><button class="btn-sm btn-danger">Удалить</button></td>
+                    </tr>
+                    <tr>
+                        <td>Электроинструмент</td>
+                        <td>Дрели, шуруповёрты, перфораторы</td>
+                        <td style="text-align:right;"><button class="btn-sm btn-danger">Удалить</button></td>
+                    </tr>
+                    <tr>
+                        <td>Крепёж</td>
+                        <td>Саморезы, гвозди, дюбели, анкеры</td>
+                        <td style="text-align:right;"><button class="btn-sm btn-danger">Удалить</button></td>
+                    </tr>
+                    <tr>
+                        <td>Отделочные материалы</td>
+                        <td>Штукатурка, шпаклёвка, обои</td>
+                        <td style="text-align:right;"><button class="btn-sm btn-danger">Удалить</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Поставщики -->
+        <div class="card">
+            <h2>Поставщики</h2>
+            <table>
+                <thead>
+                    <tr><th>Название</th><th>Контактное лицо</th><th>Телефон</th><th></th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ООО «ЦементСнаб»</td>
+                        <td>Смирнов О.Б.</td>
+                        <td>+7 (495) 123-45-67</td>
+                        <td style="text-align:right;"><button class="btn-sm btn-danger">Удалить</button></td>
+                    </tr>
+                    <tr>
+                        <td>ЗАО «КирпичПром»</td>
+                        <td>Козлова Е.А.</td>
+                        <td>+7 (812) 987-65-43</td>
+                        <td style="text-align:right;"><button class="btn-sm btn-danger">Удалить</button></td>
+                    </tr>
+                    <tr>
+                        <td>ООО «НерудПром»</td>
+                        <td>Григорьев Д.В.</td>
+                        <td>+7 (495) 555-00-11</td>
+                        <td style="text-align:right;"><button class="btn-sm btn-danger">Удалить</button></td>
+                    </tr>
+                    <tr>
+                        <td>ООО «Инструмент-Сервис»</td>
+                        <td>Фёдорова М.И.</td>
+                        <td>+7 (495) 444-22-33</td>
+                        <td style="text-align:right;"><button class="btn-sm btn-danger">Удалить</button></td>
+                    </tr>
+                    <tr>
+                        <td>ООО «МетизТорг»</td>
+                        <td>—</td>
+                        <td>+7 (800) 200-30-40</td>
+                        <td style="text-align:right;"><button class="btn-sm btn-danger">Удалить</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
